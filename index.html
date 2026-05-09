@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K.Akshayasri - Portfolio</title>
+    <meta name="description" content="Portfolio of K.Akshayasri, a Full Stack Software Developer.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Interactive Background -->
+    <div class="background-effects">
+        <div class="glow-orb" id="glow-orb"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">KA.</div>
+            <ul class="nav-links">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">K.Akshayasri</h1>
+                <h2 class="title">Full Stack Software Developer</h2>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn primary-btn">Get In Touch</a>
+                    <a href="#projects" class="btn secondary-btn">View Work</a>
+                </div>
+            </div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section fade-in">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p class="about-text">
+                        A passionate Full Stack Software Developer having an experience of building web and Mobile applications with 
+                        <span class="highlight">JavaScript</span>, <span class="highlight">Reactjs</span>, <span class="highlight">Nodejs</span>, 
+                        <span class="highlight">React Native</span> and some cool libraries and frameworks.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section fade-in">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category glass">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-list">
+                            <div class="skill-group">
+                                <h4>Front-End</h4>
+                                <div class="tags">
+                                    <span class="tag">HTML</span>
+                                    <span class="tag">CSS</span>
+                                    <span class="tag">Bootstrap</span>
+                                    <span class="tag">Javascript</span>
+                                </div>
+                            </div>
+                            <div class="skill-group">
+                                <h4>Back-End</h4>
+                                <div class="tags">
+                                    <span class="tag">Python</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category glass">
+                        <h3>Other Skills</h3>
+                        <div class="tags alt-tags">
+                            <span class="tag">Communication</span>
+                            <span class="tag">Hardworking</span>
+                            <span class="tag">Teamwork</span>
+                            <span class="tag">Time Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section fade-in">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card glass">
+                        <div class="project-content">
+                            <h3>Tourism website</h3>
+                            <p class="project-desc">Created a static website that enables the user to browse through the content, images, and videos of popular destinations.</p>
+                            <ul style="color: var(--text-secondary); margin-bottom: 1rem; padding-left: 1.5rem; font-size: 0.9rem;">
+                                <li style="margin-bottom: 0.5rem;">Developed mobile-first layout using Bootstrap flex and css box model</li>
+                                <li>Implemented Navigation via Carousal point</li>
+                            </ul>
+                            <a href="https://akshusri2011.ccbp.tech" target="_blank" style="color: var(--accent-1); text-decoration: none; font-size: 0.9rem; margin-bottom: 1rem; display: inline-block; font-weight: 600;">View Project &rarr;</a>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">Bootstrap</span>
+                                <span class="tech-tag">Flexbox</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass">
+                        <div class="project-content">
+                            <h3>Landing page of tourism</h3>
+                            <p class="project-desc">A beautiful and responsive landing page designed for a tourism agency.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>Counter</h3>
+                            <p class="project-desc">An interactive counter application with increment, decrement, and reset functionality.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section fade-in">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-card glass">
+                    <p>Interested in working together? Let's connect!</p>
+                    <p style="font-size: 1.2rem; font-weight: 600; color: var(--accent-1); margin-bottom: 2rem;">📞 9676139622</p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Name" required id="name-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required id="email-input">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Message" rows="5" required id="message-input"></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> K.Akshayasri. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
